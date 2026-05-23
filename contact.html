@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — BloomScape | Get Wholesale Flower Pricing</title>
+  <meta name="description" content="Contact BloomScape for wholesale flower pricing, bulk orders, and partnership inquiries. Reach us via phone, email, WhatsApp, or our inquiry form.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-flower">
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    </div>
+    <p class="loader-text">BloomScape</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">🌸</span><span>BloomScape</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <select id="currencySwitcher" class="currency-switcher" aria-label="Select Currency">
+          <option value="INR">₹ INR</option>
+          <option value="USD">$ USD</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+          🛒<span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero section">
+    <div class="container">
+      <div class="page-hero-content reveal">
+        <span class="section-badge">📞 Get In Touch</span>
+        <h1 class="section-title">Contact <span class="highlight">BloomScape</span></h1>
+        <p class="section-subtitle">Ready to elevate your flower supply? Reach out and we'll get you the best wholesale deal.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <form class="contact-form reveal" id="contactForm">
+          <h3 style="font-size: 1.3rem; margin-bottom: 24px; font-family: var(--font-heading);">Send Us an Inquiry</h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="business">Business Name</label>
+              <input type="text" id="business" placeholder="Your Flower Shop">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="you@business.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="requirement">Flower Requirement</label>
+            <select id="requirement">
+              <option value="">Select flower type</option>
+              <option value="roses">Roses</option>
+              <option value="marigold">Marigold</option>
+              <option value="lotus">Lotus</option>
+              <option value="jasmine">Jasmine</option>
+              <option value="orchids">Orchids</option>
+              <option value="lilies">Lilies</option>
+              <option value="seasonal">Seasonal Flowers</option>
+              <option value="mixed">Mixed / Custom</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Estimated Quantity</label>
+            <input type="text" id="quantity" placeholder="e.g., 500 stems, 100 kg, etc.">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Message</label>
+            <textarea id="message" placeholder="Tell us about your requirements, delivery schedule, or any special needs..."></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">🌷 Send Inquiry</button>
+        </form>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="contact-info-card reveal reveal-delay-1">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Visit Us</h4>
+              <p>BloomScape Wholesale Hub<br>Flower Market Road, Dadar<br>Mumbai, Maharashtra 400014</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card reveal reveal-delay-2">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 98765 43210<br>+91 91234 56789</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card reveal reveal-delay-3">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4>Email Us</h4>
+              <p>orders@bloomscape.in<br>support@bloomscape.in</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card reveal reveal-delay-4">
+            <div class="contact-icon">🕒</div>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Monday – Saturday: 4:00 AM – 8:00 PM<br>Sunday: 4:00 AM – 2:00 PM</p>
+            </div>
+          </div>
+
+          <button class="whatsapp-btn reveal reveal-delay-5" onclick="window.open('https://wa.me/919876543210', '_blank')">
+            💬 Chat on WhatsApp
+          </button>
+
+          <div class="map-container reveal reveal-delay-5">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.053!2d72.844!3d19.017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDAxJzAxLjIiTiA3MsKwNTAnMzguNCJF!5e0!3m2!1sen!2sin!4v1"
+              allowfullscreen="" loading="lazy"
+              title="BloomScape Location on Google Maps">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-icon">🌸</span><span>BloomScape</span></a>
+          <p>India's trusted B2B wholesale flower supplier. Farm-fresh blooms delivered daily to florists, wedding planners, event decorators, and retailers.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Home</a></li>
+            <li><a href="about.html">→ About Us</a></li>
+            <li><a href="products.html">→ Products</a></li>
+            <li><a href="gallery.html">→ Gallery</a></li>
+            <li><a href="contact.html">→ Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Our Flowers</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">→ Roses</a></li>
+            <li><a href="products.html">→ Marigold</a></li>
+            <li><a href="products.html">→ Lotus</a></li>
+            <li><a href="products.html">→ Jasmine</a></li>
+            <li><a href="products.html">→ Orchids</a></li>
+            <li><a href="products.html">→ Lilies</a></li>
+            <li><a href="products.html">→ Seasonal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Stay Updated</h4>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 8px; line-height: 1.7;">Subscribe for seasonal offers, new arrivals, and wholesale deals.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email address">
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BloomScape. All rights reserved.</p>
+        <p>Crafted with 🌸 for the love of flowers</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

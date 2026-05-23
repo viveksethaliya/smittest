@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomScape — Premium Wholesale Flower Supplier | Fresh Flowers Delivered Daily</title>
+  <meta name="description" content="BloomScape is a leading B2B wholesale flower supplier delivering premium quality roses, marigold, lotus, jasmine, orchids, and lilies to florists, wedding planners, and retailers across 100+ cities.">
+  <meta name="keywords" content="wholesale flowers, bulk flowers, B2B flower supplier, fresh flowers delivery, roses wholesale, marigold wholesale, wedding flowers bulk">
+  <meta property="og:title" content="BloomScape — Premium Wholesale Flower Supplier">
+  <meta property="og:description" content="Fresh flowers in wholesale, delivered daily to florists, wedding planners, and retailers.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-flower">
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    </div>
+    <p class="loader-text">BloomScape</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🌸</span>
+        <span>BloomScape</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active-link">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <select id="currencySwitcher" class="currency-switcher" aria-label="Select Currency">
+          <option value="INR">₹ INR</option>
+          <option value="USD">$ USD</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+          🛒<span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero section" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=1920&q=80" alt="Beautiful floral arrangement">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="floating-petals"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge reveal">🌿 Trusted B2B Wholesale Supplier</div>
+        <h1 class="reveal reveal-delay-1">
+          Fresh Flowers in <br>Wholesale, <span class="gradient-text">Delivered Daily</span>
+        </h1>
+        <p class="hero-description reveal reveal-delay-2">
+          Premium quality flowers for florists, weddings, events, and retailers. 
+          Farm-fresh blooms sourced daily from trusted growers across the country.
+        </p>
+        <div class="hero-buttons reveal reveal-delay-3">
+          <a href="contact.html" class="btn-primary">🌷 Get Wholesale Pricing</a>
+          <a href="contact.html" class="btn-secondary">📞 Contact Us</a>
+        </div>
+        <div class="hero-stats reveal reveal-delay-4">
+          <div class="hero-stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Retail Partners</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Flowers Daily</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Cities Served</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="trusted" id="trusted">
+    <div class="container">
+      <p class="trusted-label reveal">Trusted by businesses across India</p>
+      <div class="trusted-logos reveal reveal-delay-1">
+        <div class="trusted-item">
+          <span class="icon">🌹</span>
+          <div><div class="label">Florists</div><div class="sub-label">200+ Partners</div></div>
+        </div>
+        <div class="trusted-item">
+          <span class="icon">💒</span>
+          <div><div class="label">Wedding Planners</div><div class="sub-label">150+ Partners</div></div>
+        </div>
+        <div class="trusted-item">
+          <span class="icon">🏪</span>
+          <div><div class="label">Retailers</div><div class="sub-label">100+ Stores</div></div>
+        </div>
+        <div class="trusted-item">
+          <span class="icon">🎪</span>
+          <div><div class="label">Event Companies</div><div class="sub-label">80+ Partners</div></div>
+        </div>
+        <div class="trusted-item">
+          <span class="icon">🛕</span>
+          <div><div class="label">Temples</div><div class="sub-label">50+ Institutions</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTICS -->
+  <section class="stats section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal reveal-delay-1">
+          <div class="stat-number"><span class="counter" data-target="500">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-label">Retail Partners</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-2">
+          <div class="stat-number"><span class="counter" data-target="50000">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-label">Flowers Delivered Daily</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-3">
+          <div class="stat-number"><span class="counter" data-target="100">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-label">Cities Served</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-4">
+          <div class="stat-number"><span class="counter" data-target="10">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner section" id="cta">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <span class="section-badge">🌿 Let's Grow Together</span>
+        <h2>Need Bulk Flowers for <br><span class="highlight">Your Business?</span></h2>
+        <p>Get the freshest flowers at the best wholesale prices. Join 500+ businesses that trust BloomScape.</p>
+        <a href="contact.html" class="btn-primary" style="font-size: 1.05rem; padding: 18px 44px;">🌷 Request Wholesale Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-icon">🌸</span><span>BloomScape</span></a>
+          <p>India's trusted B2B wholesale flower supplier. Farm-fresh blooms delivered daily to florists, wedding planners, event decorators, and retailers.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Home</a></li>
+            <li><a href="about.html">→ About Us</a></li>
+            <li><a href="products.html">→ Products</a></li>
+            <li><a href="gallery.html">→ Gallery</a></li>
+            <li><a href="contact.html">→ Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Our Flowers</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">→ Roses</a></li>
+            <li><a href="products.html">→ Marigold</a></li>
+            <li><a href="products.html">→ Lotus</a></li>
+            <li><a href="products.html">→ Jasmine</a></li>
+            <li><a href="products.html">→ Orchids</a></li>
+            <li><a href="products.html">→ Lilies</a></li>
+            <li><a href="products.html">→ Seasonal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Stay Updated</h4>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 8px; line-height: 1.7;">Subscribe for seasonal offers, new arrivals, and wholesale deals.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email address">
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BloomScape. All rights reserved.</p>
+        <p>Crafted with 🌸 for the love of flowers</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

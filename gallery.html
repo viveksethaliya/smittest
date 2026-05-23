@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — BloomScape | Premium Wholesale Flower Photography</title>
+  <meta name="description" content="Explore BloomScape's stunning flower gallery. Premium wholesale roses, orchids, wedding arrangements, and seasonal bouquets captured in beautiful detail.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-flower">
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    </div>
+    <p class="loader-text">BloomScape</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">🌸</span><span>BloomScape</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="gallery.html" class="active-link">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <select id="currencySwitcher" class="currency-switcher" aria-label="Select Currency">
+          <option value="INR">₹ INR</option>
+          <option value="USD">$ USD</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+          🛒<span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero section">
+    <div class="container">
+      <div class="page-hero-content reveal">
+        <span class="section-badge">📸 Our Gallery</span>
+        <h1 class="section-title">A Glimpse of Our <span class="highlight">Blooms</span></h1>
+        <p class="section-subtitle">Browse through our curated collection of premium wholesale flowers and stunning arrangements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=600&q=80" alt="Rose garden" loading="lazy">
+          <div class="gallery-overlay"><span>Rose Garden Collection</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=600&q=80" alt="Wedding floral arrangement" loading="lazy" style="height: 350px; object-fit: cover;">
+          <div class="gallery-overlay"><span>Wedding Arrangements</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600&q=80" alt="Wholesale flower market" loading="lazy">
+          <div class="gallery-overlay"><span>Wholesale Fresh Stock</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600&q=80" alt="Orchid arrangement" loading="lazy" style="height: 380px; object-fit: cover;">
+          <div class="gallery-overlay"><span>Exotic Orchids</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=600&q=80" alt="Colorful bouquets" loading="lazy">
+          <div class="gallery-overlay"><span>Seasonal Bouquets</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=600&q=80" alt="Floral décor" loading="lazy" style="height: 300px; object-fit: cover;">
+          <div class="gallery-overlay"><span>Premium Floral Décor</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=600&q=80" alt="Red roses closeup" loading="lazy" style="height: 320px; object-fit: cover;">
+          <div class="gallery-overlay"><span>Classic Red Roses</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600&q=80" alt="Colorful flower field" loading="lazy">
+          <div class="gallery-overlay"><span>Seasonal Harvest</span></div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=600&q=80" alt="Pink flowers" loading="lazy" style="height: 360px; object-fit: cover;">
+          <div class="gallery-overlay"><span>Pink Carnations</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <span class="section-badge">🌿 Love What You See?</span>
+        <h2>Order These Blooms for <br><span class="highlight">Your Business</span></h2>
+        <p>All flowers shown in our gallery are available in wholesale quantities with daily delivery.</p>
+        <a href="contact.html" class="btn-primary" style="font-size: 1.05rem; padding: 18px 44px;">🌷 Request Wholesale Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-icon">🌸</span><span>BloomScape</span></a>
+          <p>India's trusted B2B wholesale flower supplier. Farm-fresh blooms delivered daily to florists, wedding planners, event decorators, and retailers.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Home</a></li>
+            <li><a href="about.html">→ About Us</a></li>
+            <li><a href="products.html">→ Products</a></li>
+            <li><a href="gallery.html">→ Gallery</a></li>
+            <li><a href="contact.html">→ Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Our Flowers</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">→ Roses</a></li>
+            <li><a href="products.html">→ Marigold</a></li>
+            <li><a href="products.html">→ Lotus</a></li>
+            <li><a href="products.html">→ Jasmine</a></li>
+            <li><a href="products.html">→ Orchids</a></li>
+            <li><a href="products.html">→ Lilies</a></li>
+            <li><a href="products.html">→ Seasonal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Stay Updated</h4>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 8px; line-height: 1.7;">Subscribe for seasonal offers, new arrivals, and wholesale deals.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email address">
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BloomScape. All rights reserved.</p>
+        <p>Crafted with 🌸 for the love of flowers</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

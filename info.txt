@@ -1,0 +1,131 @@
+Create a modern, premium, conversion-focused landing page for a wholesale flower resale business.
+
+Business details:
+
+* We are a B2B wholesale flower supplier and reseller.
+* We supply fresh flowers in bulk to florists, wedding planners, event decorators, temples, retailers, and flower shops.
+* Main products: roses, marigold, lotus, jasmine, orchids, lilies, carnations, and seasonal flowers.
+* Focus on freshness, daily delivery, affordable wholesale pricing, bulk orders, and reliable supply chain.
+* Target audience: flower shop owners, event decorators, wedding planners, retailers, and distributors.
+
+Design style:
+
+* Elegant, modern, clean, luxurious, and nature-inspired.
+* Use soft floral gradients with premium aesthetics.
+* Color palette: white, cream, pastel pink, floral purple, leaf green, and gold accents.
+* Smooth animations and premium micro-interactions.
+* Use glassmorphism and subtle shadows.
+* Fully responsive for mobile, tablet, and desktop.
+* Fast-loading and SEO-friendly.
+
+Landing page sections:
+
+1. Hero Section
+
+* Large full-width floral background image/video.
+* Headline:
+  “Fresh Flowers in Wholesale, Delivered Daily”
+* Subheadline:
+  “Premium quality flowers for florists, weddings, events, and retailers.”
+* CTA buttons:
+  “Get Wholesale Pricing”
+  “Contact Us”
+* Add floating flower animations.
+
+2. Trusted By Section
+
+* Showcase logos/cards of florists, wedding planners, retailers, and event companies.
+
+3. About Us Section
+
+* Brief story about the business.
+* Mention years of experience, farm partnerships, freshness guarantee, and large-scale supply capabilities.
+
+4. Product Categories Section
+
+* Beautiful product cards with images:
+
+  * Roses
+  * Marigold
+  * Lotus
+  * Jasmine
+  * Orchids
+  * Lilies
+  * Seasonal Flowers
+* Hover animations and pricing badge like “Bulk Orders Available”.
+
+5. Why Choose Us Section
+
+* Icon-based features:
+
+  * Fresh Daily Stock
+  * Wholesale Pricing
+  * Fast Delivery
+  * Bulk Availability
+  * Reliable Supply
+  * Premium Quality
+
+6. Statistics Section
+
+* Animated counters:
+
+  * 500+ Retailers
+  * 50,000+ Flowers Delivered Daily
+  * 100+ Cities Served
+  * 10+ Years Experience
+
+7. Testimonials Section
+
+* Modern testimonial cards from flower shops and wedding planners.
+
+8. Gallery Section
+
+* Masonry-style flower gallery with premium hover effects.
+
+9. How Ordering Works Section
+
+* Step-by-step timeline:
+
+  1. Choose Flowers
+  2. Request Quote
+  3. Confirm Order
+  4. Fast Delivery
+
+10. CTA Banner
+
+* Strong call-to-action with:
+  “Need Bulk Flowers for Your Business?”
+* Button:
+  “Request Wholesale Quote”
+
+11. Contact Section
+
+* Inquiry form:
+  Name, Business Name, Phone, Email, Flower Requirement, Quantity.
+* WhatsApp button.
+* Google Maps integration.
+* Business hours.
+
+12. Footer
+
+* Company info
+* Quick links
+* Social media icons
+* Newsletter subscription
+
+Technical requirements:
+
+* Use modern UI/UX.
+* Generate production-quality frontend.
+* Use React + Tailwind CSS.
+* Add Framer Motion animations.
+* Use reusable components.
+* Add dark/light mode toggle.
+* Use premium typography.
+* Include SEO meta tags.
+* Add smooth scrolling navigation.
+* Add loading animations/skeletons.
+* Use high-quality royalty-free flower images.
+* Generate complete responsive code with clean folder structure.
+
+Make the landing page visually stunning like a premium startup website, inspired by Apple-level design aesthetics mixed with luxury floral branding.

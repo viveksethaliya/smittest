@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — BloomScape | Premium Wholesale Roses, Marigold, Lotus & More</title>
+  <meta name="description" content="Browse BloomScape's premium wholesale flower collection — Roses, Marigold, Lotus, Jasmine, Orchids, Lilies, and Seasonal flowers. Bulk orders available with daily delivery.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-flower">
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    </div>
+    <p class="loader-text">BloomScape</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">🌸</span><span>BloomScape</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html" class="active-link">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <select id="currencySwitcher" class="currency-switcher" aria-label="Select Currency">
+          <option value="INR">₹ INR</option>
+          <option value="USD">$ USD</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+          🛒<span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero section">
+    <div class="container">
+      <div class="page-hero-content reveal">
+        <span class="section-badge">🌷 Our Collection</span>
+        <h1 class="section-title">Premium <span class="highlight">Flower Categories</span></h1>
+        <p class="section-subtitle">Handpicked from the finest farms, our flowers are available in bulk for your business needs — delivered fresh every day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT CATEGORIES -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="products-grid">
+        <!-- Roses -->
+        <div class="product-card reveal reveal-delay-1">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=600&q=80" alt="Premium wholesale roses">
+            <span class="product-badge">Bestseller</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Roses</h3>
+            <p>Red, white, pink, and yellow varieties. Perfect for weddings and retail.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="500" data-price-usd="6">₹500 / Box</span>
+            <button class="add-to-cart-btn" data-id="p1" data-name="Roses" data-price-inr="500" data-price-usd="6">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Marigold -->
+        <div class="product-card reveal reveal-delay-2">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1636615417627-112cf96ce8e2?w=600&q=80" alt="Fresh marigold flowers">
+            <span class="product-badge">Popular</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Marigold</h3>
+            <p>Vibrant orange and yellow garlands for temples, events, and décor.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="300" data-price-usd="4">₹300 / Box</span>
+            <button class="add-to-cart-btn" data-id="p2" data-name="Marigold" data-price-inr="300" data-price-usd="4">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Lotus -->
+        <div class="product-card reveal reveal-delay-3">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1524230659092-07f99a75c013?w=600&q=80" alt="Sacred lotus flowers">
+          </div>
+          <div class="product-card-body">
+            <h3>Lotus</h3>
+            <p>Sacred and elegant lotus blossoms for spiritual and luxury events.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="800" data-price-usd="10">₹800 / Box</span>
+            <button class="add-to-cart-btn" data-id="p3" data-name="Lotus" data-price-inr="800" data-price-usd="10">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Jasmine -->
+        <div class="product-card reveal reveal-delay-4">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1608265386093-12d81be02058?w=600&q=80" alt="Fragrant jasmine flowers">
+            <span class="product-badge">Fragrant</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Jasmine</h3>
+            <p>Fragrant jasmine strings and loose flowers. Perfect for garlands.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="400" data-price-usd="5">₹400 / Box</span>
+            <button class="add-to-cart-btn" data-id="p4" data-name="Jasmine" data-price-inr="400" data-price-usd="5">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Orchids -->
+        <div class="product-card reveal reveal-delay-1">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1566873535350-a3f5bd4c0e2e?w=600&q=80" alt="Exotic orchids">
+            <span class="product-badge">Premium</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Orchids</h3>
+            <p>Exotic orchids for luxury weddings, corporate events, and boutiques.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="1200" data-price-usd="15">₹1200 / Box</span>
+            <button class="add-to-cart-btn" data-id="p5" data-name="Orchids" data-price-inr="1200" data-price-usd="15">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Lilies -->
+        <div class="product-card reveal reveal-delay-2">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1590164813280-10ee37bc5a60?w=600&q=80" alt="Beautiful lilies">
+          </div>
+          <div class="product-card-body">
+            <h3>Lilies</h3>
+            <p>Elegant oriental and stargazer lilies. A symbol of purity and grace.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="1000" data-price-usd="12">₹1000 / Box</span>
+            <button class="add-to-cart-btn" data-id="p6" data-name="Lilies" data-price-inr="1000" data-price-usd="12">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Carnations -->
+        <div class="product-card reveal reveal-delay-3">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=600&q=80" alt="Carnation flowers">
+          </div>
+          <div class="product-card-body">
+            <h3>Carnations</h3>
+            <p>Long-lasting carnations in every color. Ideal for arrangements and events.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="600" data-price-usd="7">₹600 / Box</span>
+            <button class="add-to-cart-btn" data-id="p7" data-name="Carnations" data-price-inr="600" data-price-usd="7">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Seasonal -->
+        <div class="product-card reveal reveal-delay-4">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600&q=80" alt="Seasonal flower bouquet">
+            <span class="product-badge">Seasonal</span>
+          </div>
+          <div class="product-card-body">
+            <h3>Seasonal Flowers</h3>
+            <p>Sunflowers, chrysanthemums, and more. Fresh picks every season.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="product-price dynamic-price" data-price-inr="450" data-price-usd="5.5">₹450 / Box</span>
+            <button class="add-to-cart-btn" data-id="p8" data-name="Seasonal Flowers" data-price-inr="450" data-price-usd="5.5">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <span class="section-badge">🌿 Bulk Orders Welcome</span>
+        <h2>Need a Custom <span class="highlight">Flower Mix?</span></h2>
+        <p>Tell us your requirements and we'll prepare a custom wholesale quote just for you.</p>
+        <a href="contact.html" class="btn-primary" style="font-size: 1.05rem; padding: 18px 44px;">🌷 Request Wholesale Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-icon">🌸</span><span>BloomScape</span></a>
+          <p>India's trusted B2B wholesale flower supplier. Farm-fresh blooms delivered daily to florists, wedding planners, event decorators, and retailers.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Home</a></li>
+            <li><a href="about.html">→ About Us</a></li>
+            <li><a href="products.html">→ Products</a></li>
+            <li><a href="gallery.html">→ Gallery</a></li>
+            <li><a href="contact.html">→ Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Our Flowers</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">→ Roses</a></li>
+            <li><a href="products.html">→ Marigold</a></li>
+            <li><a href="products.html">→ Lotus</a></li>
+            <li><a href="products.html">→ Jasmine</a></li>
+            <li><a href="products.html">→ Orchids</a></li>
+            <li><a href="products.html">→ Lilies</a></li>
+            <li><a href="products.html">→ Seasonal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Stay Updated</h4>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 8px; line-height: 1.7;">Subscribe for seasonal offers, new arrivals, and wholesale deals.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email address">
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BloomScape. All rights reserved.</p>
+        <p>Crafted with 🌸 for the love of flowers</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
